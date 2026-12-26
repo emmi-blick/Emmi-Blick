@@ -21,6 +21,7 @@ Researching real business problems and exploring opportunities in AI infrastruct
 
 - Artificial Intelligence
 - AI Agents
+- AI Evaluation & Reliability
 - Enterprise Software
 - Software Development
 - Entrepreneurship
