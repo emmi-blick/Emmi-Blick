@@ -1,16 +1,30 @@
-## Hi there 👋
+# Emmi Blick
 
-<!--
-**emmi-blick/Emmi-Blick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Exploring AI, Software & Entrepreneurship
 
-Here are some ideas to get you started:
+I'm interested in how emerging technologies can solve meaningful business problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- Exploring the world of AI and software development
+- Researching opportunities in enterprise AI
+- Interested in building scalable B2B software
+- Learning by researching, experimenting and building
+
+## Currently working on
+
+**Enterprise AI Venture**
+
+Researching real business problems and exploring opportunities in AI infrastructure and agent reliability.
+
+## Areas of interest
+
+- Artificial Intelligence
+- AI Agents
+- Enterprise Software
+- Software Development
+- Entrepreneurship
+
+---
+
+*Learn. Research. Build. Validate.*
